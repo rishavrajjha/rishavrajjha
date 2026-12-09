@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi there, I'm Rishav Raj Jha 👋
 
-<!--
-**rishavrajjha/rishavrajjha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **First-Year B.Sc. Computer Science** student at **Thakur Shyamnarayan Degree College** (University of Mumbai), building a strong foundation in programming and software development.
 
-Here are some ideas to get you started:
+- 🔭 **Currently learning:** Python programming, Programming Fundamentals, Logic Building, SQL, and Git/GitHub
+- 🎯 **Career Goal:** Aspiring Software Developer & Full Stack Developer seeking entry-level software development internships
+- 📍 **Location:** Mumbai, Maharashtra, India
+- 📫 **Reach me at:** [jharishavraj0@gmail.com](mailto:jharishavraj0@gmail.com)
+- 🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/jha-rishav-raj-sanjeet)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Skills
+
+#### Currently Practicing & Building Foundations
+- **Languages:** Python (Beginner)
+- **Tools & Productivity:** Git, GitHub, VS Code, MS Word, MS Excel, PowerPoint
+
+#### Planned Learning Roadmap
+- **Core CS & Databases:** SQL, Database Management Systems (DBMS), Data Structures & Algorithms
+- **Web Development:** HTML5, CSS3, JavaScript, Backend & Full Stack Development
+
+---
+
+### 📊 GitHub Activity
+
+![Rishav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishavrajjha&show_icons=true&theme=tokyonight&hide_border=true)
+
+---
+
+### 💡 Current Focus
+Writing clean, beginner-friendly Python programs from scratch, understanding problem-solving logic, and documenting every step of my learning journey publicly on GitHub.
